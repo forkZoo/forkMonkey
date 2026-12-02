@@ -1,8 +1,8 @@
 {
   "generation": 1,
   "parent_id": null,
-  "dna_hash": "9ccba064a02c12e5",
-  "mutation_count": 253,
+  "dna_hash": "d56904221e0860a6",
+  "mutation_count": 255,
   "birth_timestamp": 355496,
   "traits": {
     "body_color": {
@@ -16,14 +16,14 @@
       "gene_sequence": "3fc73d5b"
     },
     "accessory": {
-      "value": "headphones",
+      "value": "monocle",
       "rarity": "uncommon",
-      "gene_sequence": "c1193660"
+      "gene_sequence": "4b7e2599"
     },
     "pattern": {
-      "value": "stars",
+      "value": "diamonds",
       "rarity": "uncommon",
-      "gene_sequence": "67a8d2be"
+      "gene_sequence": "e725e0b9"
     },
     "background": {
       "value": "heaven",
