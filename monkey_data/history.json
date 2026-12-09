@@ -5967,6 +5967,22 @@
         "special": "aura"
       },
       "story": "Your monkey evolved randomly!"
+    },
+    {
+      "timestamp": "2026-12-09T08:01:26.277302",
+      "dna_hash": "ba9e76a01ef1a4ed",
+      "generation": 1,
+      "mutation_count": 259,
+      "rarity_score": 65.0,
+      "traits": {
+        "body_color": "rainbow",
+        "face_expression": "cosmic",
+        "accessory": "monocle",
+        "pattern": "diamonds",
+        "background": "multiverse",
+        "special": "aura"
+      },
+      "story": "Your monkey evolved randomly!"
     }
   ]
 }
