@@ -1,17 +1,17 @@
 {
-  "dna_hash": "ba9e76a01ef1a4ed",
+  "dna_hash": "ad7c7ed559ace182",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 259,
+  "mutation_count": 261,
   "rarity_score": 65.0,
   "parent_id": null,
   "traits": {
     "body_color": {
-      "value": "rainbow",
+      "value": "crystal",
       "rarity": "legendary"
     },
     "face_expression": {
-      "value": "cosmic",
+      "value": "enlightened",
       "rarity": "legendary"
     },
     "accessory": {
@@ -31,5 +31,5 @@
       "rarity": "rare"
     }
   },
-  "last_updated": "2026-12-09T08:01:26.275867"
+  "last_updated": "2026-12-10T11:37:13.946210"
 }
