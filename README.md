@@ -113,9 +113,9 @@ Then open http://localhost:8000/web/index.html in your browser!
 
 <!-- MONKEY_STATS_START -->
 - **Generation**: 1
-- **Age**: 384 days
-- **Mutations**: 266
-- **Rarity Score**: 56.7/100
+- **Age**: 385 days
+- **Mutations**: 267
+- **Rarity Score**: 48.3/100
 <!-- MONKEY_STATS_END -->
 
 ## Family Tree
