@@ -1,8 +1,8 @@
 {
-  "dna_hash": "5398f63a9e6f1b52",
+  "dna_hash": "9311e86a5179fcdb",
   "generation": 1,
   "age_days": 0,
-  "mutation_count": 268,
+  "mutation_count": 269,
   "rarity_score": 48.333333333333336,
   "parent_id": null,
   "traits": {
@@ -23,7 +23,7 @@
       "rarity": "uncommon"
     },
     "background": {
-      "value": "volcano",
+      "value": "space",
       "rarity": "rare"
     },
     "special": {
@@ -31,5 +31,5 @@
       "rarity": "rare"
     }
   },
-  "last_updated": "2026-12-23T03:42:47.320944"
+  "last_updated": "2026-12-24T03:45:44.828879"
 }
